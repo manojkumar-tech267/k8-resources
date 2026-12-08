@@ -6,6 +6,7 @@ metadata:
     project: roboshop 
     environment: dev
     purpose: poc 
+    component: catalogue
 spec:
   containers:
   - name: nginx 

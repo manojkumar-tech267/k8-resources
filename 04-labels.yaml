@@ -3,9 +3,10 @@ kind: Pod
 metadata:
   name: labels
   labels:
-    project: Roboshop 
-    environment: Dev 
+    project: roboshop 
+    environment: dev 
     purpose: poc 
+    component: catalogue
 spec:
   containers:
   - name: nginx 

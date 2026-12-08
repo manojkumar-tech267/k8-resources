@@ -4,5 +4,6 @@ metadata:
   name: roboshop 
   labels:
     project: Roboshop 
-    environment: dev 
+    environment: dev
+    component: catalogue 
     purpose: poc
