@@ -44,5 +44,10 @@ mkdir -p $HOME/bin && cp ./kubectl $HOME/bin/kubectl && export PATH=$HOME/bin:$P
 
 
 
+# install kubens and k9s
+git clone https://github.com/ahmetb/kubectx.git
+cp kubectx/kubens /usr/local/bin/
+curl -sS https://webinstall.dev/k9s | bash
+
 
 
