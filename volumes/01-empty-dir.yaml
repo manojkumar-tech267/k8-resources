@@ -11,11 +11,15 @@ spec:
       name: nginx-logs
   - image: almalinux:9
     name: almalinux
-    command: ["sleep","2000"]
     volumeMounts:
     - mountPath: /mnt/nginx-logs
       name: nginx-logs
-      readOnly: true
+  - image: busybox:latest
+    name: busybox 
+    command: ["sleep","2000"]
+    volumeMounts:
+    - mountPath: /manoj/nginx-logs
+      name: nginx-logs
   volumes:
   - name: nginx-logs
     emptyDir:
