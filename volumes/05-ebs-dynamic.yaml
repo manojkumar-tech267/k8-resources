@@ -23,6 +23,13 @@ spec:
     volumeMounts:
     - name: persistent-storage
       mountPath: /data
+  - name: sidecar
+    image: public.ecr.aws/amazonlinux/amazonlinux
+    command: ["/bin/sh"]
+    args: ["-c", "while true; do cat /data/out.txt; sleep 10; done"]
+    volumeMounts:
+    - name: persistent-storage
+      mountPath: /data
   volumes:
   - name: persistent-storage
     persistentVolumeClaim:
