@@ -12,7 +12,7 @@ spec:
   persistentVolumeReclaimPolicy: Retain
   csi:
     driver: efs.csi.aws.com
-    volumeHandle: efs:
+    volumeHandle: fs-0d4b72f82d3f3870d
 ---
 apiVersion: v1
 kind: PersistentVolumeClaim
