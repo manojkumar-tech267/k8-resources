@@ -7,7 +7,7 @@ dnf config-manager --add-repo https://download.docker.com/linux/rhel/docker-ce.r
 dnf install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 usermod -aG docker ec2-user
 
-systemctl enable docker 
+systemctl enable docker
 systemctl start docker
 
 
